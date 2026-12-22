@@ -1365,3 +1365,12 @@ body.kv-in-view .float-social { opacity: 0; pointer-events: none; }
 .logo-name { font-family: var(--font-serif-en); font-size: 18px; letter-spacing: 0.14em; color: var(--brown); }
 .logo-sub { font-size: 11px; letter-spacing: 0.06em; color: var(--text-light); white-space: nowrap; }
 @media (max-width: 768px) { .logo-name { font-size: 15px; } .logo-sub { font-size: 10px; letter-spacing: 0.02em; } .logo { gap: 8px; } }
+
+/* Instagram枠（トップ）。画像は見切れ防止のため contain */
+.ig-feed .section-title{text-align:center}
+.ig-feed-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:720px;margin:24px auto 0}
+.ig-feed-grid a{display:block;aspect-ratio:4/5;background:var(--beige-light);border-radius:12px;overflow:hidden}
+.ig-feed-grid img{width:100%;height:100%;object-fit:contain;display:block}
+.ig-feed-more{text-align:center;margin-top:18px}
+.ig-feed-more a{color:var(--brown-light);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.ig-feed-grid{gap:8px}}

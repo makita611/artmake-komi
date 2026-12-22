@@ -141,6 +141,7 @@ function toggleFaq(btn) {
 
   function position(a) {
     if (a.closest('.float-line-btn, .float-insta-btn, [class*="float-"]')) return 'floating';
+    if (a.closest('.ig-feed')) return 'ig_feed';
     if (a.closest('.kv')) return 'hero';
     if (a.closest('.site-header, .mobile-nav')) return 'header';
     if (a.closest('footer, .site-footer')) return 'footer';
