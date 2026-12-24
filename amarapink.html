@@ -30,6 +30,18 @@
 .amara-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .amara-gallery img { width: 100%; aspect-ratio: 1; object-fit: contain; background: var(--beige); display: block; }
 @media(max-width:600px){ .amara-gallery{grid-template-columns:repeat(2,1fr);} }
+.am-cards { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; max-width:900px; margin:0 auto; }
+.am-card { background:var(--white); border:0.5px solid var(--border); padding:22px 20px; }
+.am-card h3 { font-family:var(--font-serif-ja); font-size:15px; font-weight:400; color:var(--brown); margin-bottom:8px; }
+.am-card p { font-size:13px; font-weight:300; color:var(--text-light); line-height:1.9; }
+.am-table-wrap { max-width:900px; margin:28px auto 0; overflow-x:auto; }
+.section-header + .am-table-wrap { margin-top:0; }
+.am-table { width:100%; border-collapse:collapse; font-size:13px; font-weight:300; background:var(--white); }
+.am-table th { background:var(--brown); color:var(--beige-light); padding:12px 14px; text-align:left; font-weight:300; }
+.am-table td { padding:12px 14px; border-bottom:0.5px solid var(--border); line-height:1.9; vertical-align:top; color:var(--text); }
+.am-table td:first-child { color:var(--brown); font-weight:400; width:22%; }
+.am-two { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:900px; margin:0 auto; }
+@media(max-width:700px){ .am-cards,.am-two{grid-template-columns:1fr;} .am-table th,.am-table td{padding:10px 8px;font-size:12px;} }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://artmake-komi.com/"}, {"@type": "ListItem", "position": 2, "name": "アマラピンク（メラニンケア）", "item": "https://artmake-komi.com/amarapink"}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "アマラピンク（メラニンケア）", "description": "アマラピンクは針も色素も使わないメラニンケア。専用薬剤の塗布で乳輪・デリケートゾーン・唇・ボディの色素沈着・黒ずみにアプローチ。仕組み・料金・経過を医療クリニック提携のkomiが解説。", "url": "https://artmake-komi.com/amarapink", "provider": {"@type": "Organization", "name": "KOMI ARTMAKE", "url": "https://artmake-komi.com/"}, "areaServed": ["東京", "茨城", "栃木", "群馬", "長野", "香川", "神奈川", "福岡"]}</script>
@@ -115,6 +127,48 @@
           <span class="info-chip">黒ずみ改善</span>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Worries</span>
+      <h2 class="section-title">こんなお悩みはありませんか</h2>
+    </div>
+    <div class="am-cards">
+      <div class="am-card"><h3>脱毛のあと</h3><p>毛がなくなって、デリケートゾーンの色が目に入るようになった。</p></div>
+      <div class="am-card"><h3>乳輪・乳頭の色</h3><p>出産や授乳のあと、色が濃くなったのが気になる。</p></div>
+      <div class="am-card"><h3>下着や温泉の場面</h3><p>着替えや温泉で、つい隠すようにしてしまう。</p></div>
+      <div class="am-card"><h3>唇のくすみ</h3><p>すっぴんだと顔色が暗く見える。</p></div>
+      <div class="am-card"><h3>ボディのこすれ跡</h3><p>脇・ひじ・ひざなど、摩擦でくすんだ部分がある。</p></div>
+      <div class="am-card"><h3>相談しづらい</h3><p>人には聞きにくく、ひとりで抱えている。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--beige-light)">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Area</span>
+      <h2 class="section-title">対象の部位と、アートメイクとの違い</h2>
+    </div>
+    <div class="am-cards">
+      <div class="am-card"><h3>乳輪・乳頭</h3><p>出産・授乳後や体質による黒ずみに。</p></div>
+      <div class="am-card"><h3>デリケートゾーン（VIO）</h3><p>VIセット・VIOセット・Oラインから選べます。</p></div>
+      <div class="am-card"><h3>リップ・ボディ</h3><p>唇のくすみ、脇・ひじ・ひざ・脱毛後の黒ずみに。</p></div>
+    </div>
+    <div class="am-table-wrap">
+      <table class="am-table">
+        <thead><tr><th>項目</th><th>アマラピンク</th><th>乳輪アートメイク</th></tr></thead>
+        <tbody>
+        <tr><td>仕組み</td><td>薬剤でメラニンを外へ出し、本来の肌色に近づける</td><td>針で色素を入れ、色や形を描き足す</td></tr>
+        <tr><td>針・色素</td><td>使わない</td><td>使う</td></tr>
+        <tr><td>向いているお悩み</td><td>黒ずみ・くすみを明るくしたい</td><td>色の左右差・形・境目を整えたい</td></tr>
+        <tr><td>施術後</td><td>数日〜2週間ほど皮むけ</td><td>かさぶたが取れて色が定着するのを待つ</td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
@@ -248,6 +302,93 @@
   </div>
 </section>
 
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Progress</span>
+      <h2 class="section-title">施術後の経過</h2>
+      <p class="section-note">経過には個人差があります。むけかけた皮は、はがさずに自然に取れるのを待ってください。</p>
+    </div>
+    <div class="am-table-wrap">
+      <table class="am-table">
+        <thead><tr><th>時期</th><th>肌の様子（目安）</th></tr></thead>
+        <tbody>
+        <tr><td>施術中</td><td>軽いピリつき・熱感・かゆみを感じることがあります。敏感な部位は表面麻酔を使えます。</td></tr>
+        <tr><td>1〜3日後</td><td>施術した部分が濃く見えたり、つっぱり感が出たりしたあと、薄い皮がむけ始めます。</td></tr>
+        <tr><td>1週間前後</td><td>皮むけが落ち着き、下から新しい肌が出てきます（2週間ほどかかることもあります）。</td></tr>
+        <tr><td>約1か月</td><td>肌が整い、仕上がりを確認できる時期です。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--beige-light)">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Daily Care</span>
+      <h2 class="section-title">施術の前後に気をつけること</h2>
+    </div>
+    <div class="am-two">
+      <div class="price-note-box">
+        <h3 class="price-note-title">施術の前</h3>
+        <ul class="price-note-list"><li>1週間前から、施術部位のスクラブは控える</li><li>VIOは3日前までに剃毛する</li><li>当日は施術部位にメイクや薬剤を塗らずに来院する</li><li>1か月前から、過度な日焼けを避ける</li></ul>
+      </div>
+      <div class="price-note-box">
+        <h3 class="price-note-title">施術の後</h3>
+        <ul class="price-note-list"><li>施術後6時間は、施術部位を水に濡らさない</li><li>皮むけが終わるまで、ガーゼとワセリンで保護する</li><li>皮むけが終わるまで、海・プール・サウナは控える</li><li>強い摩擦を避け、アフターケアクリームを使い終わるまで日焼けに注意する</li></ul>
+      </div>
+    </div>
+    <p class="section-note" style="margin-top:20px">生理中でも、タンポンを使用すればVIOの施術は可能です。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Attention</span>
+      <h2 class="section-title">施術を受けられない・ご相談が必要な方</h2>
+    </div>
+    <div class="price-note-box">
+      <ul class="price-note-list"><li>妊娠中の方（授乳中の方は、担当医が可否を判断します）</li><li>持病（糖尿病・腎臓病・心疾患・悪性腫瘍など）がある方</li><li>施術部位に炎症・傷・皮膚の病気がある方</li><li>感染症の既往がある方（B型・C型肝炎、梅毒、HIVなど）</li><li>1か月以内に美容施術（脱毛・ピーリング・レーザーなど）を受けた方</li><li>3か月以内に豊胸手術、6か月以内に外陰部の美容手術を受けた方</li><li>施術部位にビタミンA系の外用薬を2週間以内に使用した方</li><li>ヒアルロン酸注入後1か月未満の方</li></ul>
+      <p class="section-note" style="margin-top:16px">ハイドロキノンやビタミンCにアレルギー歴がある方、肌が敏感な方、施術部位にアートメイクや他のメラニンケアを受けたことがある方は、ご予約前にご相談ください。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--beige-light)">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">FAQ</span>
+      <h2 class="section-title">よくある質問</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">針や色素を使いますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>どちらも使いません。専用の薬剤を塗布して、肌にたまったメラニンを外へ出していくケアです。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">痛みはありますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>ピリつきや熱感、かゆみを感じることがあります。敏感な部位は表面麻酔を使えます。感じ方には個人差があります。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">真っ白や鮮やかなピンクになりますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>白く抜くものではなく、本来の明るい肌色に近づけていくケアです。仕上がりは元の色や肌質で差があります。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">何回で完成しますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>1回でも変化を感じる方が多いですが、元の色の濃さや希望の明るさによって、複数回をおすすめする場合があります。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">また黒ずみますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>摩擦やホルモンの変化などで、再びできることもあります。こすれを減らし、保湿を続けることが大切です。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">授乳中でも受けられますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>施術の可否や時期は担当医が確認して判断します。事前にご相談ください。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">使う薬剤にはどんな成分が入っていますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>複数の薬剤を段階的に使います。ボトルの表示には、ナイアシンアミド、アルファアルブチン、ビタミンC、ヒアルロン酸Na、アロエベラやカモミールのエキスなどがあります。</p></div></div>
+      <div class="faq-item"><button class="faq-question" onclick="toggleFaq(this)">どこで受けられますか？<span class="faq-icon">＋</span></button><div class="faq-answer"><p>東京（一番町まつりかクリニック）・長野（佐久平エンゼルクリニック）・横浜（ばんば整形外科）です。長野・横浜は半個室のため、デリケートゾーンは東京をおすすめしています。</p></div></div>
+    </div>
+    <p style="text-align:center;margin-top:28px;font-size:13px;"><a href="/column/am-amarapink" style="color:var(--gold);">仕組みと経過をコラムでくわしく読む →</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Artist</span>
+      <h2 class="section-title">担当するのは看護師のkomiです</h2>
+    </div>
+    <div style="max-width:640px;margin:0 auto;text-align:center">
+      <p class="body-text">アマラピンク認定看護師のkomiが担当します。お悩みやお肌の状態を伺い、合わない場合や時期をずらした方がよい場合もお伝えします。LINEの文章だけのご相談でも大丈夫です。</p>
+      <p style="margin-top:20px;font-size:13px;"><a href="/artists" style="color:var(--gold);">アーティスト紹介を見る →</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="section" style="background:var(--beige-light)">
   <div class="container">
     <div class="section-header">
@@ -270,7 +411,7 @@
     <span class="section-label">After Care</span>
     <h2 class="section-title">施術後のアフターケア</h2>
     <p class="section-note" style="margin-bottom:28px">きれいな仕上がりと定着のために、部位別のケアをまとめています。</p>
-    <a href="/aftercare" style="display:inline-block;font-family:var(--font-serif-ja);font-size:15px;letter-spacing:0.04em;color:var(--brown);border:0.5px solid var(--gold);padding:15px 36px;transition:all 0.2s">アフターケアを見る →</a>
+    <a href="/aftercare#amarapink" style="display:inline-block;font-family:var(--font-serif-ja);font-size:15px;letter-spacing:0.04em;color:var(--brown);border:0.5px solid var(--gold);padding:15px 36px;transition:all 0.2s">アフターケアを見る →</a>
   </div>
 </section>
 <section class="cta-section">
