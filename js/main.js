@@ -25,6 +25,8 @@
 const hamburger = document.querySelector('.hamburger');
 const mobileNav = document.querySelector('.mobile-nav');
 if (hamburger && mobileNav) {
+  const navList = mobileNav.querySelector('ul');
+  if (navList) navList.insertAdjacentHTML('beforeend', '<li><a class="mobile-nav-line" href="https://lin.ee/8AGmhyG" target="_blank" rel="noopener">LINEで相談・予約</a></li>');
   hamburger.addEventListener('click', () => {
     hamburger.classList.toggle('open');
     mobileNav.classList.toggle('open');
